@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="CW Support and Solutions PTY (Ltd) provides professional IT support, cybersecurity, infrastructure management and certified digital software solutions across South Africa.">
+<meta name="keywords" content="IT Support, Cybersecurity, Infrastructure Management, Digital Software, Remote IT Support, South Africa">
+<meta name="author" content="CW Support and Solutions PTY (Ltd)">
+<title>CW Support and Solutions PTY (Ltd) | Professional IT Services</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+--primary:#0a2540;
+--accent:#0077ff;
+--light:#f4f7fb;
+--text:#1a1a1a;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Inter',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#ffffff;
+color:var(--text);
+line-height:1.6;
+}
+
+header{
+background:var(--primary);
+color:#fff;
+padding:1rem 2rem;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+max-width:1200px;
+margin:auto;
+}
+
+nav ul{
+list-style:none;
+display:flex;
+gap:1.5rem;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav a:hover{
+color:var(--accent);
+}
+
+.hero{
+background:linear-gradient(to right,var(--primary),#123b63);
+color:#fff;
+padding:6rem 2rem;
+text-align:center;
+}
+
+.hero h1{
+font-size:2.8rem;
+margin-bottom:1rem;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+margin-bottom:2rem;
+}
+
+.btn{
+background:var(--accent);
+color:#fff;
+padding:0.9rem 1.6rem;
+border-radius:6px;
+text-decoration:none;
+font-weight:600;
+display:inline-block;
+transition:0.3s;
+}
+
+.btn:hover{
+background:#005fcc;
+transform:translateY(-3px);
+}
+
+section{
+padding:5rem 2rem;
+max-width:1200px;
+margin:auto;
+}
+
+h2{
+text-align:center;
+margin-bottom:1.5rem;
+color:var(--primary);
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:2rem;
+margin-top:2rem;
+}
+
+.card{
+background:var(--light);
+padding:2rem;
+border-radius:12px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-8px);
+}
+
+.about-text{
+max-width:850px;
+margin:auto;
+text-align:center;
+}
+
+.contact-wrapper{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:3rem;
+margin-top:2rem;
+}
+
+form{
+display:grid;
+gap:1rem;
+}
+
+input, textarea{
+padding:0.9rem;
+border:1px solid #ccc;
+border-radius:6px;
+width:100%;
+}
+
+iframe{
+width:100%;
+height:350px;
+border:0;
+border-radius:10px;
+}
+
+footer{
+background:var(--primary);
+color:#fff;
+padding:2.5rem 1rem;
+text-align:center;
+}
+
+.social a{
+color:#fff;
+margin:0 0.6rem;
+text-decoration:none;
+}
+
+.social a:hover{
+color:var(--accent);
+}
+
+@media(max-width:900px){
+.contact-wrapper{
+grid-template-columns:1fr;
+}
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<h3>CW Support & Solutions</h3>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About Us</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<h1>Reliable. Secure. Professional IT Solutions.</h1>
+<p>Delivering expert IT support, cybersecurity, infrastructure management and certified digital software tailored for modern businesses.</p>
+<a href="#contact" class="btn">Request a Quote</a>
+</section>
+
+<section id="about">
+<h2>About Us</h2>
+<div class="about-text">
+<p>CW Support and Solutions PTY (Ltd) was founded with a mission to provide dependable, secure and high-performance IT services to businesses across South Africa. We combine technical expertise with strategic insight to ensure seamless operations, data protection and long-term technology growth.</p>
+<p>Our team of specialists delivers tailored solutions that align with your operational goals — whether you require infrastructure management, cybersecurity protection, certified software deployment or remote assistance.</p>
+</div>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+<div class="grid">
+<div class="card">
+<h3>Infrastructure Management</h3>
+<p>Complete server, network and systems administration ensuring uptime, performance and scalability.</p>
+</div>
+<div class="card">
+<h3>Cybersecurity Solutions</h3>
+<p>Advanced security frameworks protecting your business from modern digital threats.</p>
+</div>
+<div class="card">
+<h3>Remote IT Support</h3>
+<p>Fast and secure assistance via TeamViewer and AnyDesk for immediate technical resolution.</p>
+</div>
+<div class="card">
+<h3>Certified Digital Software</h3>
+<p>Provision of the latest licensed and certified digital software tailored to business requirements.</p>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<div class="contact-wrapper">
+<form action="mailto:christogsmith@outlook.com" method="post" enctype="text/plain">
+<input type="text" name="Name" placeholder="Full Name" required>
+<input type="email" name="Email" placeholder="Email Address" required>
+<textarea name="Message" rows="6" placeholder="How can we assist you?" required></textarea>
+<button type="submit" class="btn">Send Message</button>
+</form>
+
+<div>
+<p><strong>Phone:</strong> 081 516 7615</p>
+<p><strong>Email:</strong> christogsmith@outlook.com</p>
+<p><strong>Company Registration:</strong> 2021/674393/07</p>
+<iframe src="https://maps.google.com/maps?q=Cape%20Town&t=&z=13&ie=UTF8&iwloc=&output=embed" loading="lazy"></iframe>
+</div>
+</div>
+</section>
+
+<footer>
+<p>© 2026 CW Support and Solutions PTY (Ltd). All Rights Reserved.</p>
+<div class="social">
+<a href="#">Facebook</a> |
+<a href="#">LinkedIn</a> |
+<a href="#">Instagram</a>
+</div>
+</footer>
+
+</body>
+</html>
